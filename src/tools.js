@@ -2,6 +2,7 @@
 export const TOOLS = [
  {
   "annotations": {
+   "title": "Show Academy capabilities",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -21,6 +22,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create Revit Architecture QA checklist",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -62,6 +64,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create Revit parameter plan",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -103,6 +106,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create BIM execution plan outline",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -148,6 +152,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Check IFC exchange manifest",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -208,6 +213,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Validate room area schedule",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -235,7 +241,7 @@ export const TOOLS = [
      "default": null
     },
     "tolerance_percent": {
-     "default": 1.0,
+     "default": 1,
      "type": "number"
     }
    },
@@ -253,6 +259,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Check BOQ arithmetic",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -287,6 +294,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create accreditation evidence plan",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -332,6 +340,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create course outcome matrix",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -376,6 +385,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create project stage-gate checklist",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -417,6 +427,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create project risk register",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -451,6 +462,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create post-occupancy survey",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -488,6 +500,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create facilities maintenance plan",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
@@ -529,6 +542,7 @@ export const TOOLS = [
  },
  {
   "annotations": {
+   "title": "Create technical specification outline",
    "destructiveHint": false,
    "idempotentHint": true,
    "openWorldHint": false,
