@@ -1,0 +1,8 @@
+{
+  "name": "bnm-academy-mcp",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Architecture & Built Environment Academy remote MCP connector (Cloudflare Worker). Published by BNM.",
+  "license": "MIT"
+}
