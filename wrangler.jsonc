@@ -1,5 +1,5 @@
 {
-  "name": "bnm-academy-mcp",
+  "name": "academy-mcp-connector",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
