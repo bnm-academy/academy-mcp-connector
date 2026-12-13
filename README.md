@@ -2,7 +2,7 @@
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server with 14 stateless tools for architecture, BIM/Revit, construction management and academic quality work. Published by **BNM**. Not affiliated with or endorsed by Anthropic, Autodesk, QS or any regulator.
 
-- **Endpoint:** `/mcp` (Streamable HTTP, stateless JSON responses)
+- **Endpoint:** `https://academy-mcp-connector.bnm-academy.workers.dev/mcp` (Streamable HTTP, stateless JSON responses)
 - **Sign-in:** none. The tools store nothing and connect to nothing.
 - **Companion plugin:** the Architecture & Built Environment Academy skills plugin (`bnm-academy/architecture-built-environment-academy`).
 
